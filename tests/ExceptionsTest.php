@@ -27,7 +27,8 @@ class ExceptionsTest extends TestCase
     /**
      * Test creation of Exceptions.
      *
-     * @covers       \BrightNucleus\Exception\ModuleExceptionTrait::__construct
+     * @covers       \BrightNucleus\Exception\ModuleExceptionTrait::setModule
+     * @covers       \BrightNucleus\Exception\ModuleExceptionTrait::getModule
      *
      * @dataProvider exceptionsCreationDataProvider
      *
