@@ -1,0 +1,18 @@
+name: T1 pilot
+
+on:
+  push:
+    branches: [ci/t1/main, ci/t1/master]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: brightnucleus/.github/.github/workflows/reusable-testing-v2.yml@0619e55e10e7c547b85cbec0c8e7366996242ea2
+    with:
+      minimum-php: '8.0'
+      minimum-tests: 14
+      coverage-php: '8.3'
+      test-tools: |
+        phpunit/phpunit:^9.6
