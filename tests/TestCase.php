@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Config Component.
  *
@@ -15,5 +16,4 @@ use Yoast\PHPUnitPolyfills\TestCases\TestCase as PolyfilledTestCase;
 
 class TestCase extends PolyfilledTestCase
 {
-
 }

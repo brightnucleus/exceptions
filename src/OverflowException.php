@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Overflow Exception.
  *
@@ -27,6 +28,5 @@ use OverflowException as StandardOverflowException;
  */
 class OverflowException extends StandardOverflowException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Unexpected Value Exception.
  *
@@ -30,6 +31,5 @@ use UnexpectedValueException as StandardUnexpectedValueException;
  */
 class UnexpectedValueException extends StandardUnexpectedValueException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

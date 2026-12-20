@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Domain Exception.
  *
@@ -28,6 +29,5 @@ use DomainException as StandardDomainException;
  */
 class DomainException extends StandardDomainException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

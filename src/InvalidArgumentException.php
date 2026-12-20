@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Invalid Argument Exception.
  *
@@ -27,6 +28,5 @@ use InvalidArgumentException as StandardInvalidArgumentException;
  */
 class InvalidArgumentException extends StandardInvalidArgumentException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

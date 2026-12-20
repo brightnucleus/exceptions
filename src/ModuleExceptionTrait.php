@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Module-specific Exception Trait.
  *
@@ -15,7 +16,6 @@ namespace BrightNucleus\Exception;
 
 trait ModuleExceptionTrait
 {
-
     /**
      * The name of the module that has thrown the exception.
      *

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core BadFunctionCall Exception.
  *
@@ -28,6 +29,5 @@ use BadFunctionCallException as StandardBadFunctionCallException;
  */
 class BadFunctionCallException extends StandardBadFunctionCallException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }
