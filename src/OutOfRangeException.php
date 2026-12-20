@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Out Of Range Exception.
  *
@@ -28,6 +29,5 @@ use OutOfRangeException as StandardOutOfRangeException;
  */
 class OutOfRangeException extends StandardOutOfRangeException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Out Of Bounds Exception.
  *
@@ -28,6 +29,5 @@ use OutOfBoundsException as StandardOutOfBoundsException;
  */
 class OutOfBoundsException extends StandardOutOfBoundsException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

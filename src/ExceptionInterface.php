@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Exception Interface.
  *
@@ -35,7 +36,6 @@ namespace BrightNucleus\Exception;
  */
 interface ExceptionInterface
 {
-
     /**
      * Get the name of the module that has thrown the exception.
      *

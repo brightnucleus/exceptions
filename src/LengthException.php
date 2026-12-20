@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Length Exception
  *
@@ -27,6 +28,5 @@ use LengthException as StandardLengthException;
  */
 class LengthException extends StandardLengthException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

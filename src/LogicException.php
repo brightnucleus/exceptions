@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Logic Exception
  *
@@ -28,6 +29,5 @@ use LogicException as StandardLogicException;
  */
 class LogicException extends StandardLogicException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

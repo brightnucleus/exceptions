@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Underflow Exception.
  *
@@ -28,6 +29,5 @@ use UnderflowException as StandardUnderflowException;
  */
 class UnderflowException extends StandardUnderflowException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

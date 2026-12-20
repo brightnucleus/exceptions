@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Runtime Exception.
  *
@@ -28,6 +29,5 @@ use RuntimeException as StandardRuntimeException;
  */
 class RuntimeException extends StandardRuntimeException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }

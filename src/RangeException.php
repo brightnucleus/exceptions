@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bright Nucleus Core Range Exception.
  *
@@ -29,6 +30,5 @@ use RangeException as StandardRangeException;
  */
 class RangeException extends StandardRangeException implements ExceptionInterface
 {
-
     use ModuleExceptionTrait;
 }
